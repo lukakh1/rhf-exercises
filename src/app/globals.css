@@ -24,3 +24,11 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+input {
+  @apply text-slate-100 p-2 rounded-md border-slate-400 border-2;
+}
+
+.form-field {
+  @apply transition duration-600 focus:border-slate-100 focus:scale-105 focus:outline-none;
+}
